@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projeto Base para CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para clular-->
+</head>
+
+<body>
+
+<header id="topo">
+    <h1>Portal Completo</h1>
+    <p>Projeto para estilização com CSS</p>
+
+    <nav id="menu-principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#tabela">Tabela</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+
+
+<main>
+
+<!-- INÍCIO -->
+<section id="inicio">
+    <h2>Início</h2>
+    <p>Bem-vindo ao portal completo.</p>
+    <p>Este site possui várias seções para prática de CSS.</p>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+    <h2>Sobre</h2>
+    <p>Somos uma empresa fictícia criada para fins educacionais.</p>
+    <p>Nosso objetivo é ensinar desenvolvimento web.</p>
+</section>
+
+
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+    <h2>Serviços</h2>
+
+    <div id="servico1">
+        <h3>Criação de Sites</h3>
+        <p>Desenvolvimento de páginas web modernas.</p>
+    </div>
+
+    <div id="servico2">
+        <h3>Manutenção</h3>
+        <p>Atualização e suporte técnico.</p>
+    </div>
+
+    <div id="servico3">
+        <h3>Consultoria</h3>
+        <p>Orientação para projetos digitais.</p>
+    </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+    <h2>Diferenciais</h2>
+
+    <ul>
+        <li>Atendimento rápido</li>
+        <li>Equipe especializada</li>
+        <li>Projetos personalizados</li>
+        <li>Suporte contínuo</li>
+    </ul>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+    <h2>Galeria</h2>
+
+    <div id="imagens">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_692170-MLB81753842274_012025-O.webp" alt="la casa de papel">
+        <img src="https://upload.wikimedia.org/wikipedia/pt/5/56/Kick-Ass2-Poster.jpg" alt="kiss kass">
+        <img src="https://images.virgula.me/2011/12/26/297796.jpg" alt="projeto X">
+        <img src="https://upload.wikimedia.org/wikipedia/pt/0/00/Spider-Man_No_Way_Home_poster.jpg" alt=" homem aranha">
+    </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe">
+    <h2>Equipe</h2>
+
+    <div class="membro">
+        <h3>João</h3>
+        <p>Desenvolvedor</p>
+    </div>
+
+    <div class="membro">
+        <h3>Maria</h3>
+        <p>Designer</p>
+    </div>
+
+    <div class="membro">
+        <h3>Carlos</h3>
+        <p>Gerente</p>
+    </div>
+</section>
+
+<!-- TABELA -->
+<section id="tabela">
+    <h2>Tabela de Preços</h2>
+
+    <table border="1">
+        <tr>
+            <th>Plano</th>
+            <th>Preço</th>
+            <th>Benefícios</th>
+        </tr>
+
+        <tr>
+            <td>Básico</td>
+            <td>R$ 50</td>
+            <td>1 página</td>
+        </tr>
+
+        <tr>
+            <td>Intermediário</td>
+            <td>R$ 100</td>
+            <td>5 páginas</td>
+        </tr>
+
+        <tr>
+            <td>Avançado</td>
+            <td>R$ 200</td>
+            <td>10 páginas</td>
+        </tr>
+    </table>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <h2>Perguntas Frequentes</h2>
+
+    <div class="pergunta">
+        <h3>O que vocês fazem?</h3>
+        <p>Desenvolvemos soluções web.</p>
+    </div>
+
+    <div class="pergunta">
+        <h3>Qual o prazo?</h3>
+        <p>Depende do projeto.</p>
+    </div>
+
+    <div class="pergunta">
+        <h3>Tem suporte?</h3>
+        <p>Sim, oferecemos suporte contínuo.</p>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <h2>Contato</h2>
+
+    <form>
+
+        <label for="nome">Nome</label><br>
+        <input type="text" id="nome"><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email"><br>
+
+        <label for="telefone">Telefone</label><br>
+        <input type="tel" id="telefone"><br>
+
+        <label for="assunto">Assunto</label><br>
+        <select id="assunto">
+            <option>Orçamento</option>
+            <option>Dúvida</option>
+            <option>Suporte</option>
+        </select><br>
+
+        <label for="mensagem">Mensagem</label><br>
+        <textarea id="mensagem"></textarea><br>
+
+        <input type="checkbox" id="termos">
+        <label for="termos">Aceito os termos</label><br><br>
+
+        <button>Enviar</button>
+
+    </form>
+</section>
+
+</main>
+
+<hr>
+
+<footer id="rodape">
+    <p>Projeto para prática avançada de CSS</p>
+</footer>
+
+</body>
+</html>

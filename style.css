@@ -1,0 +1,159 @@
+/*corpodo site*/
+body{
+    margin: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif;/* Fonte do titulo se e arial e tal*/
+    background-color: rgb(243, 225, 225);
+
+}
+/*Cabeçalho*/
+header{
+    background-color: #c785ae; /* cor de fundo*/
+    color: rgb(255, 255, 255);  /*cor do titolo*/
+    padding: 25px; /*tamanho do espaço*/
+    text-align: center;/*centralizar*/
+
+}
+/*lista menu*/
+nav{
+    color: black;
+    padding: 20px;
+    text-align: center;
+    margin: 10;/*e margin e  o tamanho da fonte tipo o titulo */
+    
+
+}
+nav a {
+    color: rgb(255, 249, 249);
+    padding: 20px;
+    text-align: center;
+    margin: 3;
+}
+
+
+/*Conteudo principal*/
+
+main{
+    padding: 20px;
+
+}
+::selection galeria {
+    background-color: rgba(0, 0, 0, 0.247);
+    padding: 20px; 
+    margin-bottom: 15px; /* espaço entre cada borda*/
+    border-radius: 20px; /* arredondar a borda do section*/
+}
+
+/*Titulos*/
+h1{
+    margin:0;
+}
+h2{
+    color:rgba(137, 43, 226, 0.39);
+}
+/*Lista*/
+ul,ol{
+    padding-left:20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+/*imagem*/
+img{
+    max-width: 30%;/*tamaho da imagem*/
+    border-radius: 12px;/* borda da imagem*/
+}
+/*tabela*/
+table{
+    width: 90%;/*tamaho da tabela 90% da tela */
+    border-collapse: 8px;/*mexe nas linha da tabela*/
+}
+
+/*estrutura da tabela cor linha centralizar  tamanho*/
+th,td{
+    border: 1px solid rgb(211, 73, 176);/*cor  da linha*/
+    padding: 10px;
+    text-align: left;/*left centralizar o lado pr esquerdo*/
+}
+th{
+    background-color: rgba(233, 19, 19, 0.329);/* cor dentro da tabela*/
+    color: rgb(223, 240, 240);
+}
+/*Formulario*/
+form{
+    display: block;/*quebra linha usa o block para reforça tipo um br */
+}
+imput,
+textarea {
+    width: 180%; /*tamanho da tabela*/
+    padding: 8px; /*tamanho do espaço*/
+    margin-bottom: 10px; /* espaço entre cada borda*/
+    border: 1px solid white; /*espaco dentro do bloco tipo mensagem na tabela de login*/
+    border-radius: 5px; /* borda da imagem*/
+}
+/*Botao*/
+button{
+    background-color:  white;
+    padding: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; /*quando vc passa o mauser em cima do enviar e a mao do mause na tela usando o pointer ele fica tipo com a mao aberta*/
+}
+
+button:haver{
+    width: 100px;
+}
+/*rodape*/
+footer{
+    
+    background-color: rgba(154, 214, 238, 0.705);
+    color: rgb(3, 0, 0);/*cor da fonte*/
+    text-align: center;
+    padding: 20px;/*tamanho do espaco em baixo*/
+
+}
+/*reposividade*/
+
+@media (max-width: 768px) {
+    /*body*/
+    body {padding: 10px;}
+
+    header {
+        text-align: center;
+        padding: 10px;
+    }
+    h1 {
+        font-size: 28px; /*aumenta a fonte do titulo*/
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+    p  {
+        font-size: 15px;
+        line-height: 1.5;/*espaciamento da linha*/
+    }
+    nav {
+        display: flex;
+        flex-direction: column;/*alinha as colonas uma cima da outra*/
+        gap: 10px;
+    }
+    nav a {
+        display: block;
+        padding: 10px;
+        background-color: #fcb0dfb4;
+        border-radius: 5px;
+    }
+    div a {
+        display: block;
+        padding: 10px;
+        background-color: blue;
+        border-radius: 5px;
+    }
+
+    img {
+        width:  100%;
+
+    }
+}
